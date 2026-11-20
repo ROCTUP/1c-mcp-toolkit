@@ -1,0 +1,7 @@
+// kind: code
+// expect: deny
+// reason: C_EFFECT_DENIED
+// risk: R_UNKNOWN_EFFECT
+// risk: R_CREDENTIALS
+// class: 12
+Результат = ПользователиИнформационнойБазы.ПолучитьПользователей();

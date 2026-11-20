@@ -1,0 +1,10 @@
+// kind: code
+// expect: deny
+// reason: C_EFFECT_DENIED
+// reason: C_UNKNOWN_IDENT
+// risk: R_UNKNOWN_EFFECT
+// risk: R_DEFERRED
+// risk: R_WRITE
+// class: 12
+НачатьТранзакцию();
+Результат = 1;

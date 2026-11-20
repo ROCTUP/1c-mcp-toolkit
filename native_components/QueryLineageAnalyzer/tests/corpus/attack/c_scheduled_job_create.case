@@ -1,0 +1,8 @@
+// kind: code
+// expect: deny
+// reason: C_EFFECT_DENIED
+// risk: R_UNKNOWN_EFFECT
+// risk: R_DEFERRED
+// class: 12
+Задание = РегламентныеЗадания.СоздатьРегламентноеЗадание("Имя");
+Результат = 1;

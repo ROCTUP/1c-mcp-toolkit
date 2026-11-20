@@ -1,0 +1,8 @@
+// kind: code
+// expect: confirm
+// reason: C_UNKNOWN_METHOD
+// risk: R_UNKNOWN_EFFECT
+// risk: R_WRITE
+// class: 12
+Константы.Ключ.Установить(1);
+Результат = 1;
