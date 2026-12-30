@@ -1190,7 +1190,10 @@ class FindReferencesToObjectParams(BaseModel):
 
 EXECUTE_QUERY_SCHEMA = {
     "name": "execute_query",
-    "description": "Выполняет запрос на языке запросов 1С и возвращает результат",
+    "description": (
+        "Выполняет запрос на языке запросов 1С. При успехе limit и returned показывают лимит и число "
+        "возвращённых строк. Если truncated и has_more равны true, уточните отбор для получения остальных строк."
+    ),
     "inputSchema": {
         "type": "object",
         "properties": {
