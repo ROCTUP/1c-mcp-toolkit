@@ -533,6 +533,8 @@ async def execute_query(
         - success: Boolean indicating if the query executed successfully
         - data: Array of result objects in JSON or TOON format (if successful)
         - schema: Column type information (if include_schema=True and successful)
+        - limit, returned: Effective row limit and number of rows returned on success
+        - truncated, has_more: Both true only if the limit omitted rows. Narrow the query to retrieve them.
         - error: Error message (if failed)
         
     Examples:
